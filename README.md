@@ -91,13 +91,12 @@ Training runs on a background thread and takes a few seconds. Backtests are cach
 
 ```bash
 docker build -t prepcast . && docker run -p 8000:8000 prepcast
-# open http://localhost:8000
 ```
 
 **Locally** (Python 3.11+, Node 20+):
 
 ```bash
-./run.sh            # creates a venv, installs, builds the UI, serves on :8000
+./run.sh
 ```
 
 or by hand:
@@ -149,10 +148,6 @@ Most dining services already export production records like these from their men
 3. **Plate-waste tracking:** add post-consumer waste bins with a scale, so menus can be tuned towards dishes people actually finish.
 4. **Partner app:** let recipients confirm capacity each afternoon and receive pickup notices automatically.
 5. **Multi-site:** pool learning across dining halls, with the item as a shared embedding, so a new hall gets good forecasts from day one.
-
-## Acknowledgements
-
-Built with help from Claude, an AI coding assistant, for code, testing and writing.
 
 ## License
 

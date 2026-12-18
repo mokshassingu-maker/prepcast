@@ -78,7 +78,7 @@ You'll need Python 3.11 or newer and Node 20 or newer.
 bash run.sh
 ```
 
-Then open http://localhost:8000. The first start takes about 30 seconds while it builds the simulated dining hall and trains the model.
+Then open http://127.0.0.1:8000. The first start takes about 30 seconds while it builds the simulated dining hall and trains the model.
 
 To get exactly the numbers in the table above, start it with `PREPCAST_TODAY=2026-12-11`.
 

@@ -46,7 +46,7 @@ There's also a "How it works" page that shows what affects demand the most and l
 
 Predicting demand. A machine learning model looks at things like how many students are on campus, the day of the week, exams and breaks, the weather, and what else is on the menu that day. It predicts how many servings of each dish people will want.
 
-Handling sold-out days. When a dish runs out, we don't know how many more people wanted it. If the model ignored that, it would keep making too little of popular dishes, so it adjusts for those days.
+Handling sold out days. When a dish runs out, we don't know how many more people wanted it. If the model ignored that, it would keep making too little of popular dishes, so it adjusts for those days.
 
 Deciding how much to cook. Running out is usually worse than having a little extra, so PrepCast plans a bit above its prediction on purpose. How much extra depends on how costly each dish is and a "how bad is running out" setting you can change.
 
